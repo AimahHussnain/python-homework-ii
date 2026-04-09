@@ -1,0 +1,9 @@
+print("Enter The Number (Numerator): ")
+nunm = int(input() )
+print("Enter The Number (Denominator): ")
+numb = int(input() )
+
+if nunm%numb == 0:
+    print("\n" +str(numn)+ "is divisible by")
+else:
+    print("\n" +str(nunm)+ "is divisible by")
